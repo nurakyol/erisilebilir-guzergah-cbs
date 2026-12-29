@@ -1,0 +1,34 @@
+﻿u,v,key,yol_adi,kaldirim_genisligi_m,rampa_var,zemin_kalitesi,merdiven_var,engel_turu,gecilebilir_mi,olcum_kaynagi
+846902229,1810293406,0,Atatürk Bulvarı,0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+1810293406,13384727149,0,Atatürk Bulvarı,0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+13384727149,9455566735,0,Atatürk Bulvarı,0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+9455566735,9455566746,0,Atatürk Bulvarı,0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+9455566746,6165385775,0,Atatürk Bulvarı,0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+6165385775,6446226520,0,Atatürk Bulvarı,0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+6446226520,6446226566,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+6446226566,6446226559,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+6446226559,4018960189,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+4018960189,477669600,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+477669600,13603191672,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+13603191672,13603191677,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+13603191677,477669648,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+477669648,1991228425,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+1991228425,477669612,0,Karabük-Safranbolu Yolu (D-030),0.9,False,asphalt,False,Kaldırım Dar / Rampa Eksik (Şehirlerarası Yol),True,Saha Çalışması / Belediye Ölçümü
+477669612,3873327878,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+3873327878,3889585847,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+3889585847,3889591397,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+3889591397,477669910,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+477669910,1991228510,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+1991228510,6947690770,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+6947690770,6947690730,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+6947690730,477669956,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+477669956,4087815557,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+4087815557,4087815555,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+4087815555,4087815538,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+4087815538,13848847388,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+13848847388,5487069338,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+5487069338,3762782436,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+3762782436,477669854,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+477669854,3762782092,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+3762782092,3463918299,0,Şehit Ateşe Reşat Moralı Caddesi,1.85,True,paving_stones,False,Yok,True,Belediye Erişilebilirlik Envanteri
+3463918299,3762782355,0,Ara Sokak Yaya Bağlantısı,0.75,False,sett,True,Saha Tespiti: Merdivenli Kestirme,False,Saha Çalışması (Yerinde Gözlem)

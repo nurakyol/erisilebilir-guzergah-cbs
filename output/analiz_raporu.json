@@ -1,0 +1,69 @@
+{
+  "proje": "Engelli Bireyler İçin CBS Tabanlı Erişilebilir Güzergâh Belirleme Sistemi",
+  "baslangic": {
+    "ad": "Karabük Merkez",
+    "aciklama": "Karabük Merkez Başlangıç Noktası",
+    "lat": 41.1955402,
+    "lon": 32.6231154
+  },
+  "varis": {
+    "ad": "Safranbolu",
+    "aciklama": "Safranbolu Varış Noktası",
+    "lat": 41.2456658,
+    "lon": 32.6929575
+  },
+  "veri_kaynaklari": {
+    "yol_agi": "OpenStreetMap (Overpass API / OSMnx)",
+    "yukseklik_dem": "Copernicus DEM 30m (Copernicus_DSM_COG_10_N41_00_E032_00_DEM)",
+    "yerel_tamamlama": "saha_calismasi_verileri.csv"
+  },
+  "ag_istatistikleri": {
+    "toplam_yol_segmenti": 10224,
+    "erisilebilir_yol_segmenti": 9144,
+    "analizden_cikarilan_segment": 1080,
+    "merdiven_sayisi": 10
+  },
+  "normal_en_kisa_guzergah": {
+    "guzergah_adi": "Normal En Kısa Güzergâh",
+    "segment_sayisi": 66,
+    "toplam_mesafe_m": 9195.5,
+    "toplam_mesafe_km": 9.2,
+    "toplam_erisim_maliyeti": null,
+    "ortalama_egim_yuzde": 3.87,
+    "maksimum_egim_yuzde": 35.0,
+    "toplam_tirmanis_m": 275.5,
+    "rampa_kapsama_yuzde": 58.9,
+    "merdiven_segment_sayisi": 1,
+    "erisilemez_segment_sayisi": 6,
+    "zemin_dagilimi_m": {
+      "asphalt": 5629.2,
+      "paving_stones": 3351.8,
+      "sett": 214.6
+    }
+  },
+  "erisilebilir_guzergah": {
+    "guzergah_adi": "Erişilebilir Güzergâh",
+    "segment_sayisi": 86,
+    "toplam_mesafe_m": 12097.6,
+    "toplam_mesafe_km": 12.1,
+    "toplam_erisim_maliyeti": 22448.8,
+    "ortalama_egim_yuzde": 4.22,
+    "maksimum_egim_yuzde": 11.35,
+    "toplam_tirmanis_m": 345.1,
+    "rampa_kapsama_yuzde": 91.9,
+    "merdiven_segment_sayisi": 0,
+    "erisilemez_segment_sayisi": 0,
+    "zemin_dagilimi_m": {
+      "asphalt": 11899.9,
+      "sett": 188.0,
+      "paving_stones": 9.6
+    }
+  },
+  "ciktilar": {
+    "qgis_projesi": "C:\\Users\\Nur Akyol\\OneDrive\\Masaüstü\\erisilebilir-guzergah-cbs\\output\\qgis\\erisilebilir_guzergah.qgs",
+    "geopackage": "C:\\Users\\Nur Akyol\\OneDrive\\Masaüstü\\erisilebilir-guzergah-cbs\\output\\qgis\\karabuk_safranbolu_cbs.gpkg",
+    "slope_raster_yuzde": "C:\\Users\\Nur Akyol\\OneDrive\\Masaüstü\\erisilebilir-guzergah-cbs\\output\\qgis\\egim_slope_yuzde.tif",
+    "interaktif_harita": "C:\\Users\\Nur Akyol\\OneDrive\\Masaüstü\\erisilebilir-guzergah-cbs\\output\\karabuk_safranbolu_erisilebilir_harita.html",
+    "statik_harita": "C:\\Users\\Nur Akyol\\OneDrive\\Masaüstü\\erisilebilir-guzergah-cbs\\output\\karabuk_safranbolu_guzergah_haritasi.png"
+  }
+}

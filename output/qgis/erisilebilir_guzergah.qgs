@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis projectname="Erisilebilir Guzergah CBS" version="3.34.0-Prizren">
+  <title>Karabük - Safranbolu Erişilebilir Güzergâh CBS Analizi</title>
+  <mapcanvas name="theMapCanvas">
+    <units>meters</units>
+    <extent>
+      <xmin>466225.91</xmin>
+      <ymin>4559359.07</ymin>
+      <xmax>475688.89</xmax>
+      <ymax>4567668.89</ymax>
+    </extent>
+    <destinationsrs>
+      <spatialrefsys>
+        <authid>EPSG:32636</authid>
+      </spatialrefsys>
+    </destinationsrs>
+  </mapcanvas>
+  <layer-tree-group>
+    <layer-tree-group name="Güzergâh Sonuçları" expanded="1" checked="Qt::Checked">
+      <layer-tree-layer id="baslangic_varis_id" name="Başlangıç ve Varış (Karabük - Safranbolu)" source="./karabuk_safranbolu_cbs.gpkg|layername=baslangic_varis" providerKey="ogr" checked="Qt::Checked" />
+      <layer-tree-layer id="erisilebilir_id" name="Erişilebilir Güzergâh (Dijkstra)" source="./karabuk_safranbolu_cbs.gpkg|layername=erisilebilir_guzergah" providerKey="ogr" checked="Qt::Checked" />
+      <layer-tree-layer id="normal_id" name="Normal En Kısa Güzergâh (Mesafe)" source="./karabuk_safranbolu_cbs.gpkg|layername=normal_en_kisa_guzergah" providerKey="ogr" checked="Qt::Checked" />
+    </layer-tree-group>
+    <layer-tree-group name="Erişilebilirlik ve Engeller" expanded="1" checked="Qt::Checked">
+      <layer-tree-layer id="engeller_nokta_id" name="Engeller (Merdiven / Rampa Eksikliği)" source="./karabuk_safranbolu_cbs.gpkg|layername=engeller_nokta" providerKey="ogr" checked="Qt::Checked" />
+      <layer-tree-layer id="engeller_cizgi_id" name="Engelli ve Zorlu Kesimler" source="./karabuk_safranbolu_cbs.gpkg|layername=engeller_cizgi" providerKey="ogr" checked="Qt::Checked" />
+      <layer-tree-layer id="kaldirimlar_id" name="Kaldırımlar ve Rampalı Yollar" source="./karabuk_safranbolu_cbs.gpkg|layername=kaldirimlar" providerKey="ogr" checked="Qt::Checked" />
+    </layer-tree-group>
+    <layer-tree-group name="Temel Coğrafi Katmanlar" expanded="1" checked="Qt::Checked">
+      <layer-tree-layer id="yol_agi_id" name="Yol Ağı (OpenStreetMap + Saha)" source="./karabuk_safranbolu_cbs.gpkg|layername=yol_agi" providerKey="ogr" checked="Qt::Checked" />
+      <layer-tree-layer id="slope_pct_id" name="Eğim Analizi (Slope %)" source="./egim_slope_yuzde.tif" providerKey="gdal" checked="Qt::Checked" />
+      <layer-tree-layer id="dem_utm_id" name="Yükseklik Verisi (Copernicus DEM)" source="./copernicus_dem_utm.tif" providerKey="gdal" checked="Qt::Unchecked" />
+    </layer-tree-group>
+  </layer-tree-group>
+  <projectlayers>
+    <maplayer type="vector" geometry="Point">
+      <id>baslangic_varis_id</id>
+      <datasource>./karabuk_safranbolu_cbs.gpkg|layername=baslangic_varis</datasource>
+      <layername>Başlangıç ve Varış (Karabük - Safranbolu)</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol type="marker" name="0" alpha="1">
+            <layer class="SimpleMarker" enabled="1">
+              <prop k="color" v="15,23,42,255" />
+              <prop k="outline_color" v="255,255,255,255" />
+              <prop k="outline_width" v="0.4" />
+              <prop k="size" v="4.5" />
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line">
+      <id>erisilebilir_id</id>
+      <datasource>./karabuk_safranbolu_cbs.gpkg|layername=erisilebilir_guzergah</datasource>
+      <layername>Erişilebilir Güzergâh (Dijkstra)</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol type="line" name="0" alpha="1">
+            <layer class="SimpleLine" enabled="1">
+              <prop k="line_color" v="16,185,129,255" />
+              <prop k="line_width" v="1.4" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="line_style" v="solid" />
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line">
+      <id>normal_id</id>
+      <datasource>./karabuk_safranbolu_cbs.gpkg|layername=normal_en_kisa_guzergah</datasource>
+      <layername>Normal En Kısa Güzergâh (Mesafe)</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol type="line" name="0" alpha="1">
+            <layer class="SimpleLine" enabled="1">
+              <prop k="line_color" v="220,38,38,255" />
+              <prop k="line_width" v="1.1" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="line_style" v="dash" />
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Point">
+      <id>engeller_nokta_id</id>
+      <datasource>./karabuk_safranbolu_cbs.gpkg|layername=engeller_nokta</datasource>
+      <layername>Engeller (Merdiven / Rampa Eksikliği)</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol type="marker" name="0" alpha="1">
+            <layer class="SimpleMarker" enabled="1">
+              <prop k="color" v="245,158,11,255" />
+              <prop k="outline_color" v="255,255,255,255" />
+              <prop k="outline_width" v="0.4" />
+              <prop k="size" v="3.2" />
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line">
+      <id>engeller_cizgi_id</id>
+      <datasource>./karabuk_safranbolu_cbs.gpkg|layername=engeller_cizgi</datasource>
+      <layername>Engelli ve Zorlu Kesimler</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol type="line" name="0" alpha="1">
+            <layer class="SimpleLine" enabled="1">
+              <prop k="line_color" v="239,68,68,255" />
+              <prop k="line_width" v="0.7" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="line_style" v="solid" />
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line">
+      <id>kaldirimlar_id</id>
+      <datasource>./karabuk_safranbolu_cbs.gpkg|layername=kaldirimlar</datasource>
+      <layername>Kaldırımlar ve Rampalı Yollar</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol type="line" name="0" alpha="1">
+            <layer class="SimpleLine" enabled="1">
+              <prop k="line_color" v="59,130,246,255" />
+              <prop k="line_width" v="0.5" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="line_style" v="solid" />
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line">
+      <id>yol_agi_id</id>
+      <datasource>./karabuk_safranbolu_cbs.gpkg|layername=yol_agi</datasource>
+      <layername>Yol Ağı (OpenStreetMap + Saha)</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol type="line" name="0" alpha="1">
+            <layer class="SimpleLine" enabled="1">
+              <prop k="line_color" v="148,163,184,255" />
+              <prop k="line_width" v="0.35" />
+              <prop k="line_width_unit" v="MM" />
+              <prop k="line_style" v="solid" />
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="raster">
+      <id>slope_pct_id</id>
+      <datasource>./egim_slope_yuzde.tif</datasource>
+      <layername>Eğim Analizi (Slope %)</layername>
+      <provider>gdal</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="raster">
+      <id>dem_utm_id</id>
+      <datasource>./copernicus_dem_utm.tif</datasource>
+      <layername>Yükseklik Verisi (Copernicus DEM)</layername>
+      <provider>gdal</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:32636</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+  </projectlayers>
+</qgis>
